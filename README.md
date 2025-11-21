@@ -52,7 +52,7 @@ Tahapan analisis yang dilakukan:
 ---
 
 ## 🚀 Deployment
-- **Streamlit App**: [Klik di sini](https://telco-company-churn-predictor.streamlit.app/)  
+- **Streamlit App**: [Klik di sini](https://telco-customer-churn-analytics.streamlit.app/)  
 - **Tableau Dashboard**: [Klik di sini](https://public.tableau.com/app/profile/lie.benedict.yahliel/viz/TelcoCompany_17595010148000/Dashboard1)  
 
 ---
